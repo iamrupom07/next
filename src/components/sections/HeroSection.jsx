@@ -69,7 +69,7 @@ export default function HeroSection() {
   const slide = slides[currentSlide];
 
   return (
-    <section className="relative h-screen w-full overflow-hidden bg-neutral-900">
+    <section className="relative min-h-screen w-full overflow-hidden bg-neutral-900">
       {/* 1. Cinematic Background Layer */}
       <AnimatePresence mode="wait">
         <motion.div
