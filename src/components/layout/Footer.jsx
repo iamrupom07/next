@@ -79,7 +79,7 @@ export default function Footer() {
                     <h4 className="font-bold text-slate-900 mb-1">Email Us</h4>
                     <a
                       href="mailto:majumdergroupindustries@gmail.com"
-                      className="text-primary hover:underline font-medium"
+                      className="text-primary hover:underline font-medium max-sm:text-sm"
                     >
                       majumdergroupindustries@gmail.com
                     </a>
