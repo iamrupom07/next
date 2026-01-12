@@ -69,7 +69,7 @@ export default function HeroSection() {
   const slide = slides[currentSlide];
 
   return (
-    <section className="relative min-h-screen w-full overflow-hidden bg-neutral-900">
+    <section className="relative h-screen w-full overflow-hidden bg-neutral-900">
       {/* 1. Cinematic Background Layer */}
       <AnimatePresence mode="wait">
         <motion.div
@@ -162,7 +162,7 @@ export default function HeroSection() {
                     ease: [0.215, 0.61, 0.355, 1],
                     delay: 0.3,
                   }}
-                  className="font-heading font-bold text-6xl md:text-8xl lg:text-9xl text-white leading-[0.9] tracking-tight mb-8 drop-shadow-lg"
+                  className="font-heading font-bold text-5xl md:text-7xl lg:text-8xl text-white leading-[0.9] tracking-tight mb-8 drop-shadow-lg"
                   dangerouslySetInnerHTML={{ __html: slide.title }}
                 />
 
